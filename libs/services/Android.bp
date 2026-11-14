@@ -25,6 +25,7 @@ package {
 
 cc_library_shared {
     name: "libservices",
+    recovery_available: true,
     srcs: [
         "src/content/ComponentName.cpp",
         "src/os/DropBoxManager.cpp",
