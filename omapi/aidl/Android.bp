@@ -19,6 +19,7 @@ package {
 aidl_interface {
     name: "android.se.omapi",
     vendor_available: true,
+    recovery_available: true,
     srcs: ["android/se/omapi/*.aidl"],
     stability: "vintf",
     backend: {

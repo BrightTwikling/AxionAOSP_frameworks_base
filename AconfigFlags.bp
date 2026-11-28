@@ -780,6 +780,7 @@ java_aconfig_library {
 
 rust_aconfig_library {
     name: "libandroid_security_flags_rust",
+    recovery_available: true,
     crate_name: "android_security_flags",
     aconfig_declarations: "android.security.flags-aconfig",
 }

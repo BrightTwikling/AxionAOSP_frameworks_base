@@ -19,6 +19,7 @@ package {
 aidl_interface {
     name: "android.security.aaid_aidl",
     srcs: ["android/security/keystore/*.aidl"],
+    recovery_available: true,
     unstable: true,
     backend: {
         rust: {
